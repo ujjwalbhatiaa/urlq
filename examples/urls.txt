@@ -1,0 +1,4 @@
+https://shop.example.com/items/42?utm_source=newsletter&utm_medium=email&color=blue&size=L#reviews
+https://blog.example.com/posts/hello-world?fbclid=AbC123&ref_src=twsrc
+https://docs.example.com/guide?lang=en&version=2&gclid=XyZ789
+https://EXAMPLE.com:443/a/b/../c/%7Eteam?b=2&a=1

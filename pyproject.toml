@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urlq"
+version = "1.0.0"
+description = "Inspect URLs and do query-string surgery: parse, get/set/remove params, strip tracking parameters, normalize, check"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ujjwal Bhatia" }]
+dependencies = []
+
+[project.scripts]
+urlq = "urlq.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["urlq*"]
